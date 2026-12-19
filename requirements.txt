@@ -1,0 +1,5 @@
+flask
+pymysql
+pymongo
+python-dotenv
+cryptography
