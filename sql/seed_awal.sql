@@ -1,5 +1,4 @@
--- Jalankan SETELAH schema_mysql.sql
-USE studio_foto_db;
+-- Jalankan SETELAH schema_mysql_.sql
 
 INSERT INTO users (nama, username, password_hash, role, no_hp) VALUES
 ('Admin Studio',  'admin',  'hash_dummy_admin', 'admin',      '081200000001'),
