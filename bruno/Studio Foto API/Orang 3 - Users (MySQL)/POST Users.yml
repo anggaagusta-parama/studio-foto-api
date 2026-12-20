@@ -1,0 +1,29 @@
+info:
+  name: POST Users
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mysql/users
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Bagas Pratama",
+        "username": "foto_bagas",
+        "password_hash": "$2b$12$dummyhashfotografer99999",
+        "role": "fotografer",
+        "no_hp": "081234567899",
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

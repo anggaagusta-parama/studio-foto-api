@@ -1,0 +1,28 @@
+info:
+  name: POST Ruang Studio
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mongo/ruang-studio
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Studio D",
+        "tema": "Korean Pastel",
+        "deskripsi": "Background warna pastel lembut dengan softbox dan kursi estetik",
+        "kapasitas": 4,
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
