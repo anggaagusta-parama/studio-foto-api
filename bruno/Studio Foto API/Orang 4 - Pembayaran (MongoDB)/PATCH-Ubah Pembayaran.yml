@@ -1,0 +1,22 @@
+info:
+  name: PATCH-Ubah Pembayaran
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: http://localhost:5000/api/mongo/pembayaran/1
+  body:
+    type: json
+    data: |-
+      {
+        "metode": "transfer",
+        "catatan": "Ganti metode ke transfer bank"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
