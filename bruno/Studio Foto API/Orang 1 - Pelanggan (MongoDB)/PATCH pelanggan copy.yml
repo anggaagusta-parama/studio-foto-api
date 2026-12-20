@@ -1,0 +1,19 @@
+info:
+  name: PATCH pelanggan copy
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: http://localhost:5000/api/mongo/pelanggan/4
+  body:
+    type: json
+    data: '{"nama": "Test Diubah"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

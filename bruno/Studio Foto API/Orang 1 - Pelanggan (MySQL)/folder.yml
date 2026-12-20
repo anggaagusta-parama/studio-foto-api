@@ -1,0 +1,7 @@
+info:
+  name: Orang 1 - Pelanggan (MySQL)
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit
