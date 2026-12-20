@@ -33,6 +33,8 @@ ROUTE_MODULES = [
     ("routes.paket_foto", ["mysql_paket_foto_bp", "mongo_paket_foto_bp"]),   # Orang 2
     ("routes.booking", ["mysql_booking_bp", "mongo_booking_bp"]),            # Orang 3
     ("routes.pembayaran", ["mysql_pembayaran_bp", "mongo_pembayaran_bp"]),   # Orang 4
+    ("routes.ruang_studio", ["ruang_studio_bp"]),
+    ("routes.users", ["users_bp"]),
 ]
 
 for module_name, bp_names in ROUTE_MODULES:
