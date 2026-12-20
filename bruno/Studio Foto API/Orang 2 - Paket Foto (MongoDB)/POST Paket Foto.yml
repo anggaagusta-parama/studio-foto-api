@@ -1,0 +1,29 @@
+info:
+  name: POST Paket Foto
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mongo/paket-foto
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Paket Studio Mini",
+        "deskripsi": "45 menit sesi foto studio, 15 foto edit, 1 background polos",
+        "jenis": "jasa",
+        "harga": 175000,
+        "durasi_menit": 45,
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
