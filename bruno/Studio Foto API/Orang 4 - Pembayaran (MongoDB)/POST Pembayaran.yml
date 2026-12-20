@@ -1,0 +1,26 @@
+info:
+  name: POST Pembayaran
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mongo/pembayaran
+  body:
+    type: json
+    data: |-
+      {
+        "id_booking": 1,
+        "id_user": 1,
+        "jumlah": 50000,
+        "metode": "qris",
+        "jenis": "dp",
+        "catatan": "Pembayaran DP"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

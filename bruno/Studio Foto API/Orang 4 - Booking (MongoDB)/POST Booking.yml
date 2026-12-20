@@ -1,0 +1,33 @@
+info:
+  name: POST Booking
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mongo/booking
+  body:
+    type: json
+    data: |-
+      {
+        "id_pelanggan": 1,
+        "id_fotografer": 2,
+        "id_ruang": 1,
+        "id_admin": 1,
+        "waktu_mulai": "2026-12-25 10:00:00",
+        "waktu_selesai": "2026-12-25 11:00:00",
+        "catatan": "Tes booking dari Bruno",
+        "items": [
+          {
+            "id_paket": 1,
+            "qty": 1
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
