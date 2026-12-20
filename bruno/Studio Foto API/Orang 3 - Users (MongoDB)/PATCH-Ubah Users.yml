@@ -1,0 +1,26 @@
+info:
+  name: PATCH-Ubah Users
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: http://localhost:5000/api/mongo/users/2
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Budi Santoso (Update)",
+        "no_hp": "081234567888",
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

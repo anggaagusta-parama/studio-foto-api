@@ -1,0 +1,27 @@
+info:
+  name: PATCH-Ubah Ruang Studio
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: http://localhost:5000/api/mysql/ruang-studio/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nama": "Studio A (Update)",
+        "tema": "Minimalis Putih Modern",
+        "kapasitas": 8,
+        "is_active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
