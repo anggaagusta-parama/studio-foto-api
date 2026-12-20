@@ -1,0 +1,7 @@
+info:
+  name: Orang 1 - Pelanggan (MongoDB)
+  type: folder
+  seq: 2
+
+request:
+  auth: inherit

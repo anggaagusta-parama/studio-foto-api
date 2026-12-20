@@ -1,0 +1,19 @@
+info:
+  name: POST pelanggan
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:5000/api/mysql/pelanggan
+  body:
+    type: json
+    data: '{"nama": "Test Pelanggan", "no_hp": "081399990001", "email": "test@example.com"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
